@@ -4,3 +4,7 @@ print("Welocme to my repo!")
 print('------------------')
 print('Add new data!')
 print('------------------')
+
+print('------------------')
+print('Add new data with VS code!')
+print('------------------')
